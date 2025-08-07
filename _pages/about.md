@@ -54,6 +54,7 @@ Publication
   </div>
   <div style="flex: 1; font-size: 0.75rem; line-height: 1.1; display: flex; flex-direction: column; justify-content: space-between;">
     <div>
+      <p style="margin: 0.3em 0;">ACM International Conference on Information and Knowledge Management (CIKM 2025)</p>
       <p style="margin: 0.3em 0;"><strong>ThoughtForest-KGQA: A Multi-chain Tree Search for Knowledge Graph Reasoning</strong></p>
       <p style="margin: 0.3em 0;">Quan, X., <strong>Zhou, Y.</strong>, Yao, J.</p>
       <p style="margin: 0.3em 0;">Proposed ThoughtForest-KGQA, a hierarchical reinforcement learning framework using multi-chain tree search for multi-hop question answering over knowledge graphs</p>
