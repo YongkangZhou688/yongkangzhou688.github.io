@@ -10,8 +10,7 @@ redirect_from:
 
 Welcome! I’m **Yongkang Zhou**, a second-year M.S. student in Computer Technology at East China Normal University (ECNU), advised by Prof. Junjie Yao. 
 
-My current research focuses on building reliable and efficient **Large Language Model** systems, with a particular emphasis on **Retrieval-Augmented Generation**
-and **Information Retrieval**. I am also open to broader directions where LLMs can be applied responsibly and effectively for societal benefit.
+My research investigates how structured knowledge, particularly from knowledge graphs, can be integrated with adaptive reasoning to improve the reliability and interpretability of large language model systems. I explore retrieval-augmented generation and adaptive reasoning frameworks to realize this integration and ultimately build verifiable, socially responsible, and transparent AI.
 
 I am currently pursuing Ph.D. programs in Computer Science and related fields, with a long-term goal of advancing the theoretical foundations and system design of knowledge-driven AI systems.
 
@@ -20,7 +19,6 @@ You can find my cv here: [Yongkang Zhou's Curriculum Vitae](../assets/Curriculum
 News
 ------
 - 🎉 **Aug 2025** — Our paper **ThoughtForest-KGQA: A Multi-chain Tree Search for Knowledge Graph Reasoningr** accepted at **CIKM 2025**
-- 📄 **Jun 2025** — Paper GEAR: **Graph-Efficient Augmented Retrieval** submitted to **ICDE 2026**
 - 🎤 **May 2025** — Presented **ProRAG** at **DASFAA 2025 (Oral Presentation)** in Singapore
 - 🎉 **Jan 2025** — Paper **ProRAG: Towards Reliable and Proficient AIGC-based Digital Avatar** accepted at **DASFAA 2025**
 - 🧑‍🎓 **Sep 2023** — Starting my Master's program at the school of Computer Science and Technology, ECNU.
@@ -73,10 +71,9 @@ Under Review
   </div>
   <div style="flex: 1; font-size: 0.75rem; line-height: 1.1; display: flex; flex-direction: column; justify-content: space-between;">
     <div>
-      <p style="margin: 0.3em 0;">IEEE International Conference on Data Engineering (ICDE 2026)</p>
-      <p style="margin: 0.3em 0;"><strong>GEAR: Graph-efficient Augmented Retrieval via Adaptive Knowledge-path Fusion</strong></p>
+      <p style="margin: 0.3em 0;"><strong>GEAR: Graph-Efficient Augmented Retrieval via Adaptive Multi-Space Navigation</strong></p>
       <p style="margin: 0.3em 0;"><strong>Zhou, Y.</strong>, Quan, X., Hou, Y., Xu, G., Wang, J., Yao, J.</p>
-      <p style="margin: 0.3em 0;">Proposed GEAR, a multi-head graph retrieval framework that improves accuracy and efficiency by fusing diverse pattern spaces and subgraph structures</p>
+      <p style="margin: 0.3em 0;">Proposed GEAR, an adaptive multi-sapce retrieval framework that integrates cross-space re-ranking followed by guided subgraph construction to form coherent graph contexts.</p>
     </div>
     <p style="margin: 0.3em 0;">
       📑 <a href="../assets/ICDE2026_pw.pdf" target="_blank">PDF</a> &nbsp;&nbsp;
