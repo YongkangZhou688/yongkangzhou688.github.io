@@ -12,7 +12,7 @@ Welcome! I’m **Yongkang Zhou**, a second-year M.S. student in Computer Technol
 
 My research investigates how structured knowledge, particularly from knowledge graphs, can be integrated with adaptive reasoning to improve the reliability and interpretability of large language model systems. I explore retrieval-augmented generation and adaptive reasoning frameworks to realize this integration and ultimately build verifiable, socially responsible, and transparent AI.
 
-I am currently pursuing Ph.D. programs in Computer Science and related fields, with a long-term goal of advancing the theoretical foundations and system design of knowledge-driven AI systems.
+I am currently seeking Ph.D. opportunities in Computer Science related fields, with a long-term goal of advancing the theoretical foundations and system design of knowledge-driven AI systems.
 
 You can find my cv here: [Yongkang Zhou's Curriculum Vitae](../assets/Curriculum_Vitae.pdf).
 
