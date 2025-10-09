@@ -14,7 +14,7 @@ My research investigates how structured knowledge, particularly from knowledge g
 
 I am currently seeking Ph.D. opportunities in Computer Science related fields, with a long-term goal of advancing the theoretical foundations and system design of knowledge-driven AI systems.
 
-You can find my cv here: [Yongkang Zhou's Curriculum Vitae](../assets/Curriculum_Vitae.pdf).
+You can find my cv here: [Yongkang Zhou's Curriculum Vitae](../assets/Yongkang_Zhou (4).pdf).
 
 News
 ------
