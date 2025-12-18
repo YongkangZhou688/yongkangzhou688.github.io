@@ -18,6 +18,8 @@ You can find my cv here: [Yongkang Zhou's Curriculum Vitae](../assets/Yongkang_Z
 
 News
 ------
+- 🎉 **Oct 2025** — Our paper PsyFusiOn-RAG: A Multi-source Knowledge Fusion Model for Psychological Dialogue Generation accepted at **Journal of Chinese Information Processing** (CCF T1)
+- 🏅 **Sep 2025** — Received First-Class Academic Excellence Scholarship (top 5%)
 - 🎉 **Aug 2025** — Our paper **ThoughtForest-KGQA: A Multi-chain Tree Search for Knowledge Graph Reasoningr** accepted at **CIKM 2025**
 - 🎤 **May 2025** — Presented **ProRAG** at **DASFAA 2025 (Oral Presentation)** in Singapore
 - 🎉 **Jan 2025** — Paper **ProRAG: Towards Reliable and Proficient AIGC-based Digital Avatar** accepted at **DASFAA 2025**
