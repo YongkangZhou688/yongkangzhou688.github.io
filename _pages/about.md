@@ -78,7 +78,7 @@ Under Review
       <p style="margin: 0.3em 0;">Proposed GEAR, an adaptive multi-sapce retrieval framework that integrates cross-space re-ranking followed by guided subgraph construction to form coherent graph contexts.</p>
     </div>
     <p style="margin: 0.3em 0;">
-      📑 <a href="../assets/ICDE2026_pw.pdf" target="_blank">PDF</a> &nbsp;&nbsp;
+      📑 <a href="../assets/TKDE2025 (7).pdf" target="_blank">PDF</a> &nbsp;&nbsp;
       🛠️ <a href="https://github.com/gabbyzyk/GEAR" target="_blank">Code</a>
     </p>
   </div>
