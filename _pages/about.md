@@ -14,6 +14,8 @@ My research investigates how structured knowledge, particularly from knowledge g
 
 I am currently seeking Ph.D. opportunities in Computer Science related fields, with a long-term goal of advancing the theoretical foundations and system design of knowledge-driven AI systems.
 
+Outside of my academic work, I’m a proud dog and cat person—and the unofficial photographer for ECNU’s furry residents 🐶🐱. I am also a passionate home cook and a self-proclaimed prodigy when it comes to Chinese cuisine.🧑‍🍳
+
 You can find my cv here: [Yongkang Zhou's Curriculum Vitae](../assets/Yongkang_Zhou_CV.pdf).
 
 News
@@ -73,7 +75,7 @@ Under Review
   </div>
   <div style="flex: 1; font-size: 0.75rem; line-height: 1.1; display: flex; flex-direction: column; justify-content: space-between;">
     <div>
-      <p style="margin: 0.3em 0;"><strong>GEAR: Graph-Efficient Augmented Retrieval via Adaptive Knowledge-Path Fusion</strong></p>
+      <p style="margin: 0.3em 0;"><strong>GEAR: Efficient Multi-Space Navigation for Graph-Enhanced Augmented Generation</strong></p>
       <p style="margin: 0.3em 0;"><strong>Zhou, Y.</strong>, Quan, X., Hou, Y., Xu, G., Wang, J., Yao, J.</p>
       <p style="margin: 0.3em 0;">Proposed GEAR, an adaptive multi-sapce retrieval framework that integrates cross-space re-ranking followed by guided subgraph construction to form coherent graph contexts.</p>
     </div>
