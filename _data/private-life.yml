@@ -1,0 +1,39 @@
+# Private life gallery content
+# Store images under:
+# - images/life/animals/
+# - images/life/cooking/
+# - images/life/travel/
+#
+# Example item format:
+# - title: "Orange cat near the library"
+#   image: "life/animals/library-cat.jpg"
+#   alt: "Orange cat sleeping on a stone bench"
+#   description: "A short note about the moment, the place, and why it mattered."
+#   meta: "ECNU, spring afternoon"
+
+intro:
+  eyebrow: "Beyond Research"
+  lead: "A quieter page for moments outside the lab."
+  body: "This page is a living album for the animals I meet on campus, the meals I cook for myself and friends, and the places I travel through."
+
+sections:
+  - id: animals
+    eyebrow: "Campus Diary"
+    title: "Animals at School"
+    description: "Cats, dogs, birds, and the small encounters that make the campus feel more alive."
+    empty_message: "The first set of campus animal photographs and notes will appear here soon."
+    items: []
+
+  - id: cooking
+    eyebrow: "Kitchen Notes"
+    title: "Home Cooking"
+    description: "Dishes I cook after class and research, with short notes on taste, process, and memory."
+    empty_message: "A selection of home-cooked meals and stories is being curated for this section."
+    items: []
+
+  - id: travel
+    eyebrow: "On The Road"
+    title: "Travel"
+    description: "Photos from trips, city walks, and quiet scenes worth keeping."
+    empty_message: "Travel photographs and reflections will be added here as the album grows."
+    items: []
