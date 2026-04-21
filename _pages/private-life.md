@@ -37,20 +37,44 @@ classes: private-life-page
           {{ section.intro_body | markdownify }}
         </div>
 
-        <figure class="travel-featured">
-          <a class="image-popup travel-featured__link" href="{{ section.featured_image.image | prepend: '/images/' | prepend: base_path }}">
-            <img src="{{ section.featured_image.image | prepend: '/images/' | prepend: base_path }}" alt="{{ section.featured_image.alt }}">
-          </a>
-        </figure>
+        <div class="travel-carousel" data-travel-carousel>
+          <div class="travel-carousel__viewport">
+            <button class="travel-carousel__control travel-carousel__control--prev" type="button" aria-label="Previous photo" data-travel-prev>
+              &#8249;
+            </button>
 
-        <div class="travel-gallery">
-          {% for image in section.gallery %}
-            <figure class="travel-gallery__item">
-              <a class="image-popup travel-gallery__link" href="{{ image.image | prepend: '/images/' | prepend: base_path }}">
+            <div class="travel-carousel__track" data-travel-track>
+              <figure class="travel-carousel__slide is-active" data-travel-slide>
+                <a class="image-popup travel-carousel__image-link" href="{{ section.featured_image.image | prepend: '/images/' | prepend: base_path }}">
+                  <img src="{{ section.featured_image.image | prepend: '/images/' | prepend: base_path }}" alt="{{ section.featured_image.alt }}">
+                </a>
+              </figure>
+
+              {% for image in section.gallery %}
+                <figure class="travel-carousel__slide" data-travel-slide>
+                  <a class="image-popup travel-carousel__image-link" href="{{ image.image | prepend: '/images/' | prepend: base_path }}">
+                    <img src="{{ image.image | prepend: '/images/' | prepend: base_path }}" alt="{{ image.alt }}" loading="lazy" decoding="async">
+                  </a>
+                </figure>
+              {% endfor %}
+            </div>
+
+            <button class="travel-carousel__control travel-carousel__control--next" type="button" aria-label="Next photo" data-travel-next>
+              &#8250;
+            </button>
+          </div>
+
+          <div class="travel-carousel__thumbs" data-travel-thumbs>
+            <button class="travel-carousel__thumb is-active" type="button" aria-label="Show photo 1" data-travel-thumb>
+              <img src="{{ section.featured_image.image | prepend: '/images/' | prepend: base_path }}" alt="{{ section.featured_image.alt }}">
+            </button>
+
+            {% for image in section.gallery %}
+              <button class="travel-carousel__thumb" type="button" aria-label="Show photo {{ forloop.index | plus: 1 }}" data-travel-thumb>
                 <img src="{{ image.image | prepend: '/images/' | prepend: base_path }}" alt="{{ image.alt }}" loading="lazy" decoding="async">
-              </a>
-            </figure>
-          {% endfor %}
+              </button>
+            {% endfor %}
+          </div>
         </div>
       </div>
     {% elsif section.items and section.items.size > 0 %}
@@ -85,3 +109,63 @@ classes: private-life-page
     {% endif %}
   </section>
 {% endfor %}
+
+<script>
+  (function () {
+    const carousels = document.querySelectorAll("[data-travel-carousel]");
+
+    carousels.forEach((carousel) => {
+      const slides = Array.from(carousel.querySelectorAll("[data-travel-slide]"));
+      const thumbs = Array.from(carousel.querySelectorAll("[data-travel-thumb]"));
+      const prev = carousel.querySelector("[data-travel-prev]");
+      const next = carousel.querySelector("[data-travel-next]");
+      let current = 0;
+
+      const render = (index) => {
+        current = (index + slides.length) % slides.length;
+
+        slides.forEach((slide, idx) => {
+          slide.classList.toggle("is-active", idx === current);
+        });
+
+        thumbs.forEach((thumb, idx) => {
+          thumb.classList.toggle("is-active", idx === current);
+          if (idx === current) {
+            thumb.setAttribute("aria-current", "true");
+            thumb.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
+          } else {
+            thumb.removeAttribute("aria-current");
+          }
+        });
+      };
+
+      prev.addEventListener("click", () => render(current - 1));
+      next.addEventListener("click", () => render(current + 1));
+
+      thumbs.forEach((thumb, idx) => {
+        thumb.addEventListener("click", () => render(idx));
+      });
+
+      let touchStartX = null;
+      const viewport = carousel.querySelector(".travel-carousel__viewport");
+
+      viewport.addEventListener("touchstart", (event) => {
+        touchStartX = event.changedTouches[0].clientX;
+      }, { passive: true });
+
+      viewport.addEventListener("touchend", (event) => {
+        if (touchStartX === null) return;
+        const touchEndX = event.changedTouches[0].clientX;
+        const delta = touchEndX - touchStartX;
+
+        if (Math.abs(delta) > 40) {
+          render(delta < 0 ? current + 1 : current - 1);
+        }
+
+        touchStartX = null;
+      }, { passive: true });
+
+      render(0);
+    });
+  })();
+</script>
