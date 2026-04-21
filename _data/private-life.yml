@@ -35,5 +35,28 @@ sections:
     eyebrow: "On The Road"
     title: "Travel"
     description: "Photos from trips, city walks, and quiet scenes worth keeping."
-    empty_message: "Travel photographs and reflections will be added here as the album grows."
-    items: []
+    layout: "editorial_gallery"
+    intro_body: |
+      With a camera in hand, I always love exploring new corners of the world! From the tranquil paths of Japan to the bustling streets of Singapore, traveling allows me to embrace diverse cultures and capture the vibrant beauty of everyday life, including the occasional friendly street cat.
+
+      Beyond the beautiful views, these journeys constantly remind me of our shared humanity across different cultures. For me, experiencing the world firsthand is simply the best way to keep an open mind and foster empathy and respect.
+    featured_image:
+      image: "life/travel/hakone-lake-torii.jpg"
+      alt: "Lake view with a red torii gate beneath dark clouds"
+    gallery:
+      - image: "life/travel/kyoto-pagoda-dusk.jpg"
+        alt: "A five-story pagoda at dusk above Kyoto rooftops"
+      - image: "life/travel/temple-cat.jpg"
+        alt: "A traveler greeting a black-and-white cat on temple steps"
+      - image: "life/travel/kamakura-sailboats.jpg"
+        alt: "Beach shoreline with sailboats scattered across the sea"
+      - image: "life/travel/summer-fireworks.jpg"
+        alt: "Fireworks blooming against the night sky"
+      - image: "life/travel/singapore-merlion.jpg"
+        alt: "Merlion fountain facing Marina Bay Sands"
+      - image: "life/travel/tokyo-tower-night.jpg"
+        alt: "Tokyo Tower framed by a city street at night"
+      - image: "life/travel/kyoto-river-sky.jpg"
+        alt: "A calm river under a wide blue sky with drifting clouds"
+      - image: "life/travel/kyoto-station-atrium.jpg"
+        alt: "Steel-and-glass atrium inside Kyoto Station"

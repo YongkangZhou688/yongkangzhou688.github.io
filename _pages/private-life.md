@@ -22,7 +22,7 @@ classes: private-life-page
 </section>
 
 {% for section in life.sections %}
-  <section class="life-section" id="{{ section.id }}">
+  <section class="life-section{% if section.layout == 'editorial_gallery' %} life-section--travel{% endif %}" id="{{ section.id }}">
     <div class="life-section__header">
       <p class="life-section__eyebrow">{{ section.eyebrow }}</p>
       <h2>{{ section.title }}</h2>
@@ -31,7 +31,29 @@ classes: private-life-page
       </div>
     </div>
 
-    {% if section.items and section.items.size > 0 %}
+    {% if section.layout == "editorial_gallery" %}
+      <div class="travel-editorial">
+        <div class="travel-editorial__intro">
+          {{ section.intro_body | markdownify }}
+        </div>
+
+        <figure class="travel-featured">
+          <a class="image-popup travel-featured__link" href="{{ section.featured_image.image | prepend: '/images/' | prepend: base_path }}">
+            <img src="{{ section.featured_image.image | prepend: '/images/' | prepend: base_path }}" alt="{{ section.featured_image.alt }}">
+          </a>
+        </figure>
+
+        <div class="travel-gallery">
+          {% for image in section.gallery %}
+            <figure class="travel-gallery__item">
+              <a class="image-popup travel-gallery__link" href="{{ image.image | prepend: '/images/' | prepend: base_path }}">
+                <img src="{{ image.image | prepend: '/images/' | prepend: base_path }}" alt="{{ image.alt }}" loading="lazy" decoding="async">
+              </a>
+            </figure>
+          {% endfor %}
+        </div>
+      </div>
+    {% elsif section.items and section.items.size > 0 %}
       <div class="life-grid">
         {% for item in section.items %}
           <article class="life-card">
