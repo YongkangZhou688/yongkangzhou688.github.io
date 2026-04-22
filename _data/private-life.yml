@@ -17,46 +17,67 @@ intro:
   body: "This page is a living album for the animals I meet on campus, the meals I cook for myself and friends, and the places I travel through."
 
 sections:
-  - id: animals
-    eyebrow: "Campus Diary"
-    title: "Animals at School"
-    description: "Cats, dogs, birds, and the small encounters that make the campus feel more alive."
-    empty_message: "The first set of campus animal photographs and notes will appear here soon."
-    items: []
+- id: animals
+  eyebrow: "Campus Diary"
+  title: "Animals at School"
+  description: "Cats, dogs, birds, and the small encounters that make the campus feel more alive."
+  layout: "editorial_gallery"
+  intro_body: |
+    During my seven years at ECNU, my involvement with the campus animal protection society fostered a profound bond with the local stray cats. It has been deeply moving to witness the pure trust and love that blossoms between animals and humans through our collective efforts in TNR (Trap-Neuter-Return), scientific feeding, and crafting winter shelters.
 
-  - id: cooking
-    eyebrow: "Kitchen Notes"
-    title: "Home Cooking"
-    description: "Dishes I cook after class and research, with short notes on taste, process, and memory."
-    empty_message: "A selection of home-cooked meals and stories is being curated for this section."
-    items: []
+    In fact, these feline friends have become my most cherished memory and the strongest emotional tie to my alma mater. Documenting their lives through my lens is a true honor; though their time with us may be brief, the moments we shared will live forever in my memory.
+  featured_image:
+    image: "life/animals/gray-tabby-closeup.jpg"
+    alt: "A gray tabby cat looking directly into the camera"
+  gallery:
+    - image: "life/animals/orange-cat-in-grass.jpg"
+      alt: "An orange cat sleeping in sunlit grass"
+    - image: "life/animals/calico-curled-up.jpg"
+      alt: "A calico cat curled up among fallen leaves"
+    - image: "life/animals/white-cat-in-box.jpg"
+      alt: "A white cat tucked into a small box beside a fence"
+    - image: "life/animals/orange-white-cat-portrait.jpg"
+      alt: "An orange-and-white cat sitting upright on a concrete ledge"
+    - image: "life/animals/cat-on-path.jpg"
+      alt: "A white cat sitting quietly in front of a flower-filled shrine display"
+    - image: "life/animals/cat-resting-on-ground.jpg"
+      alt: "Two campus cats resting on the pavement"
+    - image: "life/animals/cat-by-campus-greenery.jpg"
+      alt: "Two cats sleeping side by side on a blue blanket"
 
-  - id: travel
-    eyebrow: "On The Road"
-    title: "Travel"
-    description: "Photos from trips, city walks, and quiet scenes worth keeping."
-    layout: "editorial_gallery"
-    intro_body: |
-      With a camera in hand, I always love exploring new corners of the world! From the tranquil paths of Japan to the bustling streets of Singapore, traveling allows me to embrace diverse cultures and capture the vibrant beauty of everyday life, including the occasional friendly street cat.
+- id: cooking
+  eyebrow: "Kitchen Notes"
+  title: "Home Cooking"
+  description: "Dishes I cook after class and research, with short notes on taste, process, and memory."
+  empty_message: "A selection of home-cooked meals and stories is being curated for this section."
+  items: []
 
-      Beyond the beautiful views, these journeys constantly remind me of our shared humanity across different cultures. For me, experiencing the world firsthand is simply the best way to keep an open mind and foster empathy and respect.
-    featured_image:
-      image: "life/travel/hakone-lake-torii.jpg"
-      alt: "Lake view with a red torii gate beneath dark clouds"
-    gallery:
-      - image: "life/travel/kyoto-pagoda-dusk.jpg"
-        alt: "A five-story pagoda at dusk above Kyoto rooftops"
-      - image: "life/travel/temple-cat.jpg"
-        alt: "A traveler greeting a black-and-white cat on temple steps"
-      - image: "life/travel/kamakura-sailboats.jpg"
-        alt: "Beach shoreline with sailboats scattered across the sea"
-      - image: "life/travel/summer-fireworks.jpg"
-        alt: "Fireworks blooming against the night sky"
-      - image: "life/travel/singapore-merlion.jpg"
-        alt: "Merlion fountain facing Marina Bay Sands"
-      - image: "life/travel/tokyo-tower-night.jpg"
-        alt: "Tokyo Tower framed by a city street at night"
-      - image: "life/travel/kyoto-river-sky.jpg"
-        alt: "A calm river under a wide blue sky with drifting clouds"
-      - image: "life/travel/kyoto-station-atrium.jpg"
-        alt: "Steel-and-glass atrium inside Kyoto Station"
+- id: travel
+  eyebrow: "On The Road"
+  title: "Travel"
+  description: "Photos from trips, city walks, and quiet scenes worth keeping."
+  layout: "editorial_gallery"
+  intro_body: |
+    With a camera in hand, I always love exploring new corners of the world! From the tranquil paths of Japan to the bustling streets of Singapore, traveling allows me to embrace diverse cultures and capture the vibrant beauty of everyday life, including the occasional friendly street cat.
+
+    Beyond the beautiful views, these journeys constantly remind me of our shared humanity across different cultures. For me, experiencing the world firsthand is simply the best way to keep an open mind and foster empathy and respect.
+  featured_image:
+    image: "life/travel/hakone-lake-torii.jpg"
+    alt: "Lake view with a red torii gate beneath dark clouds"
+  gallery:
+    - image: "life/travel/kyoto-pagoda-dusk.jpg"
+      alt: "A five-story pagoda at dusk above Kyoto rooftops"
+    - image: "life/travel/temple-cat.jpg"
+      alt: "A traveler greeting a black-and-white cat on temple steps"
+    - image: "life/travel/kamakura-sailboats.jpg"
+      alt: "Beach shoreline with sailboats scattered across the sea"
+    - image: "life/travel/summer-fireworks.jpg"
+      alt: "Fireworks blooming against the night sky"
+    - image: "life/travel/singapore-merlion.jpg"
+      alt: "Merlion fountain facing Marina Bay Sands"
+    - image: "life/travel/tokyo-tower-night.jpg"
+      alt: "Tokyo Tower framed by a city street at night"
+    - image: "life/travel/kyoto-river-sky.jpg"
+      alt: "A calm river under a wide blue sky with drifting clouds"
+    - image: "life/travel/kyoto-station-atrium.jpg"
+      alt: "Steel-and-glass atrium inside Kyoto Station"
