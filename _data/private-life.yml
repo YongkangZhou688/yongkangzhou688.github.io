@@ -47,8 +47,29 @@ sections:
   eyebrow: "Kitchen Notes"
   title: "Home Cooking"
   description: "Dishes I cook after class and research, with short notes on taste, process, and memory."
-  empty_message: "A selection of home-cooked meals and stories is being curated for this section."
-  items: []
+  layout: "editorial_gallery"
+  intro_body: |
+    I have a deep appreciation for diverse global cuisines, but my greatest joy comes from preparing meals myself. Stepping away from papers to chop, simmer, and stir is my favorite way to find relief from the rigors of research.
+
+    I love immersing myself in the rhythm of the kitchen, and the ultimate reward is always the smile on my wife's face when we sit down to share a meal. As an aspiring international scholar, I often joke that cooking is a mandatory survival skill—after all, when you inevitably crave the comforting taste of your hometown in a foreign country, you simply have to roll up your sleeves and recreate it yourself!
+  featured_image:
+    image: "life/cooking/home-cooked-dinner-spread.jpg"
+    alt: "A home-cooked dinner spread with mapo tofu, braised chicken wings, greens, and purple rice"
+  gallery:
+    - image: "life/cooking/tomato-braised-pasta.jpg"
+      alt: "A plate of tomato-braised pasta topped with grated cheese"
+    - image: "life/cooking/pan-seared-steak.jpg"
+      alt: "Slices of pan-seared steak on a white plate"
+    - image: "life/cooking/pesto-pasta.jpg"
+      alt: "A bowl of pesto pasta finished with grated cheese"
+    - image: "life/cooking/creamy-bacon-pasta.jpg"
+      alt: "Creamy bacon pasta with mushrooms and grated cheese"
+    - image: "life/cooking/creamy-fish-plate.jpg"
+      alt: "A fish fillet in a creamy sauce with spinach and cherry tomatoes"
+    - image: "life/cooking/red-wine-beef-stew.jpg"
+      alt: "A bowl of red wine beef stew with carrots, onions, and celery"
+    - image: "life/cooking/spicy-beef-noodle-bowl.jpg"
+      alt: "A spicy beef noodle bowl with bok choy and potatoes"
 
 - id: travel
   eyebrow: "On The Road"
