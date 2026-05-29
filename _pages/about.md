@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-Welcome! I’m **Yongkang Zhou**, a last-year M.S. student in Computer Technology at East China Normal University (ECNU), advised by Prof. Junjie Yao. 
+Welcome! I’m **Zhou Yongkang**, a last-year M.S. student in Computer Technology at East China Normal University (ECNU), advised by Prof. Junjie Yao. 
 
 <!--
 My research investigates how structured knowledge, particularly from knowledge graphs, can be integrated with adaptive reasoning to improve the reliability and interpretability of large language model systems. I explore retrieval-augmented generation and adaptive reasoning frameworks to realize this integration and ultimately build verifiable, socially responsible, and transparent AI.
@@ -23,7 +23,7 @@ I am currently seeking Ph.D. opportunities in Computer Science related fields, w
 Outside of my academic work, I’m a proud dog and cat person—and the unofficial photographer for ECNU’s furry residents 🐶🐱. I am also a passionate home cook and a self-proclaimed prodigy when it comes to Chinese cuisine.🧑‍🍳
 
 <!--
-You can find my cv here: [Yongkang Zhou's Curriculum Vitae](../assets/Yongkang_Zhou_CV.pdf).
+You can find my cv here: [Zhou Yongkang's Curriculum Vitae](../assets/Yongkang_Zhou_CV.pdf).
 -->
 
 News
@@ -97,7 +97,6 @@ Under Review
   </div>
 </div>
 -->
-
 
 
 
