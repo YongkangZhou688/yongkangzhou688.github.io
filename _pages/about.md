@@ -10,27 +10,38 @@ redirect_from:
 
 Welcome! I’m **Yongkang Zhou**, a last-year M.S. student in Computer Technology at East China Normal University (ECNU), advised by Prof. Junjie Yao. 
 
+<!--
 My research investigates how structured knowledge, particularly from knowledge graphs, can be integrated with adaptive reasoning to improve the reliability and interpretability of large language model systems. I explore retrieval-augmented generation and adaptive reasoning frameworks to realize this integration and ultimately build verifiable, socially responsible, and transparent AI.
+-->
 
+I am currently seeking Ph.D. opportunities in Computer Science related fields.
+
+<!--
 I am currently seeking Ph.D. opportunities in Computer Science related fields, with a long-term goal of advancing the theoretical foundations and system design of knowledge-driven AI systems.
+-->
 
 Outside of my academic work, I’m a proud dog and cat person—and the unofficial photographer for ECNU’s furry residents 🐶🐱. I am also a passionate home cook and a self-proclaimed prodigy when it comes to Chinese cuisine.🧑‍🍳
 
+<!--
 You can find my cv here: [Yongkang Zhou's Curriculum Vitae](../assets/Yongkang_Zhou_CV.pdf).
+-->
 
 News
 ------
-- 🎉 **Oct 2025** — Our paper **PsyFusiOn-RAG: A Multi-source Knowledge Fusion Model for Psychological Dialogue Generation** accepted at **Journal of Chinese Information Processing** (CCF T1)
 - 🏅 **Sep 2025** — Received First-Class Academic Excellence Scholarship (top 5%)
-- 🎉 **Aug 2025** — Our paper **ThoughtForest-KGQA: A Multi-chain Tree Search for Knowledge Graph Reasoning** accepted at **CIKM 2025**
-- 🎤 **May 2025** — Presented **ProRAG** at **DASFAA 2025 (Oral Presentation)** in Singapore
-- 🎉 **Jan 2025** — Paper **ProRAG: Towards Reliable and Proficient AIGC-based Digital Avatar** accepted at **DASFAA 2025**
 - 🧑‍🎓 **Sep 2023** — Starting my Master's program at the school of Computer Science and Technology, ECNU.
 - 🎓 **Jul 2023** — Obtained a B.E. degree in Computer Science from the School of Computer Science and Technology, ECNU.
 - 👨‍💻 **Dec 2022** — Starting my internship as a junior researcher in Gritworld, Shanghai, China.
 
+<!--
+- 🎉 **Oct 2025** — Our paper **PsyFusiOn-RAG: A Multi-source Knowledge Fusion Model for Psychological Dialogue Generation** accepted at **Journal of Chinese Information Processing** (CCF T1)
+- 🎉 **Aug 2025** — Our paper **ThoughtForest-KGQA: A Multi-chain Tree Search for Knowledge Graph Reasoning** accepted at **CIKM 2025**
+- 🎤 **May 2025** — Presented **ProRAG** at **DASFAA 2025 (Oral Presentation)** in Singapore
+- 🎉 **Jan 2025** — Paper **ProRAG: Towards Reliable and Proficient AIGC-based Digital Avatar** accepted at **DASFAA 2025**
+-->
 
 
+<!--
 Publication
 ------
 <div style="display: flex; align-items: stretch; gap: 10px; margin-bottom: 2em;">
@@ -85,8 +96,7 @@ Under Review
     </p>
   </div>
 </div>
-
-
+-->
 
 
 
