@@ -5,7 +5,7 @@
     "email": "gabbyzhou0512@gmail.com",
     "phone": "",
     "website": "https://gabbyzyk.github.io",
-    "summary": "My research is in basic computer science, especially data management and information retrieval. I am interested in organizing public text collections and structured records so that educational and historical materials can be easier to find, understand, and reuse.",
+    "summary": "My research lies at the intersection of computer science and digital humanities, especially data management and information retrieval. I am interested in interdisciplinary work that helps public-domain knowledge resources support social good, with a focus on making educational and historical materials easier to access, preserve, understand, and reuse.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -78,8 +78,8 @@
     {
       "name": "Research Scope",
       "keywords": [
-        "Transparent workflows for organizing and searching public texts",
-        "Verifiable use of academic, educational, and cultural materials"
+        "Public-domain knowledge resources for social good",
+        "Transparent workflows for educational and historical materials"
       ]
     }
   ],

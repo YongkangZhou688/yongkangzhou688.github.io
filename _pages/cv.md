@@ -16,9 +16,9 @@ Education
 
 Research Scope
 ======
-My research is in basic computer science, with a focus on data management and information retrieval. It explores how to organize, retrieve, evaluate, and present publicly available texts, benchmark datasets, and structured data.
+My research lies at the intersection of computer science and digital humanities, with a focus on data management and information retrieval. I am interested in interdisciplinary research that helps public-domain knowledge resources become more usable for social good.
 
-The research context is digital humanities and educational resources. My goal is to improve the usability and verifiability of these materials for academic and public use through transparent and traceable workflows for data organization, search, and evaluation.
+More specifically, I care about making educational and historical materials easier to access, preserve, understand, and reuse through transparent and traceable workflows for data organization, search, and evaluation.
 
 Selected Research Project
 ======

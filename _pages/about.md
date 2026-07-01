@@ -10,9 +10,9 @@ redirect_from:
 
 Welcome! I’m **Yongkang Zhou**. I completed my B.E. in Computer Science and Technology and my master's studies in Computer Technology at East China Normal University (ECNU), advised by Prof. Junjie Yao.
 
-My research interests lie in basic computer science, especially data management and information retrieval. I care about how public collections of texts and structured records can be organized so that knowledge does not stay hidden in archives, scans, or scattered datasets.
+My research interests lie at the intersection of computer science and digital humanities, especially data management and information retrieval. I am interested in interdisciplinary research that helps public-domain knowledge resources become more usable for social good.
 
-I hope my work can help educational and historical materials become easier to find, understand, and reuse by students, teachers, researchers, and the wider public. I am especially interested in transparent workflows that support access, preservation, and trust while keeping the original sources visible.
+More specifically, I care about making educational and historical materials easier to access, preserve, understand, and reuse by students, teachers, researchers, and the wider public, while keeping the original sources visible and trustworthy.
 
 Outside of my academic work, I’m a proud dog and cat person and the unofficial photographer for ECNU’s campus animals. I am also a passionate home cook.
 
