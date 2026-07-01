@@ -1,10 +1,10 @@
 {
-  "name": "academic-pages",
+  "name": "yongkang-zhou-personal-website",
   "version": "0.8.1.1",
-  "description": "Academic Pages Mistakes Jekyll theme npm build scripts",
+  "description": "Jekyll build scripts for Yongkang Zhou's personal website",
   "repository": {
     "type": "git",
-    "url": "https://github.com/academicpages/academicpages.github.io"
+    "url": ""
   },
   "keywords": [
     "jekyll",
@@ -17,9 +17,9 @@
   ],
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/academicpages/academicpages.github.io/issues"
+    "url": ""
   },
-  "homepage": "https://github.com/academicpages/academicpages.github.io",
+  "homepage": "",
   "engines": {
     "node": ">= 0.10.0"
   },
