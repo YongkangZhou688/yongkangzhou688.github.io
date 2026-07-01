@@ -1,9 +1,3 @@
 main:
-  - title: "Publications"
-    url: /publications/
-
-  - title: "CV"
-    url: /cv/
-
   - title: "Private Life"
     url: /private-life/
