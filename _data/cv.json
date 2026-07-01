@@ -5,7 +5,7 @@
     "email": "gabbyzhou0512@gmail.com",
     "phone": "",
     "website": "https://gabbyzyk.github.io",
-    "summary": "My research is in basic computer science, especially data management and information retrieval. I work on organizing, retrieving, evaluating, and presenting publicly available texts, benchmark datasets, and structured data for academic and public use.",
+    "summary": "My research is in basic computer science, especially data management and information retrieval. I am interested in organizing public text collections and structured records so that educational and historical materials can be easier to find, understand, and reuse.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -90,7 +90,7 @@
       "publisher": "Database Systems for Advanced Applications (DASFAA 2025)",
       "releaseDate": "2025-05-26",
       "website": "",
-      "summary": "A source-based question-answering study for organizing and searching publicly available educational and historical texts."
+      "summary": "A source-based question-answering study that supports public access to educational and historical materials."
     }
   ],
   "presentations": [
@@ -99,7 +99,7 @@
       "event": "DASFAA 2025",
       "date": "2025-05-26",
       "location": "Singapore",
-      "description": "Presented peer-reviewed work on source-based question answering for public educational and historical materials."
+      "description": "Presented peer-reviewed work on source-based question answering for public access to educational and historical materials."
     }
   ],
   "teaching": [],

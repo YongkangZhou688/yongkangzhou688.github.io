@@ -10,9 +10,9 @@ redirect_from:
 
 Welcome! I’m **Yongkang Zhou**. I completed my B.E. in Computer Science and Technology and my master's studies in Computer Technology at East China Normal University (ECNU), advised by Prof. Junjie Yao.
 
-My research interests lie in basic computer science, especially data management and information retrieval. I work on organizing, retrieving, evaluating, and presenting publicly available texts, benchmark datasets, and structured data, with application contexts in digital humanities, educational resources, and cultural materials.
+My research interests lie in basic computer science, especially data management and information retrieval. I care about how public collections of texts and structured records can be organized so that knowledge does not stay hidden in archives, scans, or scattered datasets.
 
-I am interested in transparent and traceable workflows that make public academic and cultural resources easier to search, verify, and use for research, teaching, and public access.
+I hope my work can help educational and historical materials become easier to find, understand, and reuse by students, teachers, researchers, and the wider public. I am especially interested in transparent workflows that support access, preservation, and trust while keeping the original sources visible.
 
 Outside of my academic work, I’m a proud dog and cat person and the unofficial photographer for ECNU’s campus animals. I am also a passionate home cook.
 
@@ -26,7 +26,7 @@ News
 
 Research
 ------
-My recent work studies source-based question answering over publicly available educational and historical texts. The goal is to organize source materials, retrieve relevant evidence, and present answers in a way that remains readable, traceable, and verifiable.
+My recent work studies source-based question answering over educational and historical texts. The broader goal is to support public access to these materials by connecting questions with relevant sources and presenting evidence in a readable and traceable way.
 
 Publication
 ------
@@ -39,7 +39,7 @@ Publication
       <p style="margin: 0.3em 0;">International Conference on Database Systems for Advanced Applications (DASFAA 2025)</p>
       <p style="margin: 0.3em 0;"><strong>ProRAG: Towards Reliable and Proficient AIGC-based Digital Avatar</strong></p>
       <p style="margin: 0.3em 0;"><strong>Zhou, Y.</strong>, Yan, M., Xu, G., Yao, J.</p>
-      <p style="margin: 0.3em 0;">A source-based question-answering study for organizing and searching public educational and historical materials.</p>
+      <p style="margin: 0.3em 0;">A source-based question-answering study that supports public access to educational and historical materials.</p>
     </div>
   </div>
 </div>
