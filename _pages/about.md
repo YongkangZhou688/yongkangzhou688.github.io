@@ -1,14 +1,14 @@
 ---
 permalink: /
 classes: about-page
-title: "About Me"
+title: "Yongkang Zhou"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-Welcome! I’m **Yongkang Zhou**. I completed my B.E. in Computer Science and Technology and my master's studies in Computer Technology at East China Normal University (ECNU), advised by Prof. Junjie Yao.
+Welcome! I’m **Yongkang Zhou**. I completed both my B.E. in Computer Science and Technology and my master's studies in Computer Technology at East China Normal University (ECNU).
 
 My research interests lie at the intersection of computer science and digital humanities, especially data management and information retrieval. I am interested in interdisciplinary research that helps public-domain knowledge resources become more usable for social good.
 
