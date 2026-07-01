@@ -16,9 +16,9 @@ Education
 
 Research Scope
 ======
-My research lies at the intersection of computer science and digital humanities, with a focus on data management and information retrieval. I am interested in interdisciplinary research that helps public-domain knowledge resources become more usable for social good.
+My research lies at the intersection of computer science and digital humanities, with a focus on data management and information retrieval. I am interested in interdisciplinary research that helps public-domain digital humanities materials better serve social good.
 
-More specifically, I care about making educational and historical materials easier to access, preserve, understand, and reuse through transparent and traceable workflows for data organization, search, and evaluation.
+More specifically, I care about improving access to educational and historical materials through transparent and traceable workflows for data organization, search, and evaluation.
 
 Selected Research Project
 ======

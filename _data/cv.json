@@ -5,7 +5,7 @@
     "email": "gabbyzhou0512@gmail.com",
     "phone": "",
     "website": "",
-    "summary": "My research lies at the intersection of computer science and digital humanities, especially data management and information retrieval. I am interested in interdisciplinary work that helps public-domain knowledge resources support social good, with a focus on making educational and historical materials easier to access, preserve, understand, and reuse.",
+    "summary": "My research lies at the intersection of computer science and digital humanities, especially data management and information retrieval. I am interested in interdisciplinary work that helps public-domain digital humanities materials better serve social good, with a focus on improving access to educational and historical materials.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -73,7 +73,7 @@
     {
       "name": "Research Scope",
       "keywords": [
-        "Public-domain knowledge resources for social good",
+        "Public-domain digital humanities materials for social good",
         "Transparent workflows for educational and historical materials"
       ]
     }

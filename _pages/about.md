@@ -10,9 +10,9 @@ redirect_from:
 
 Welcome! I’m **Yongkang Zhou**. I completed both my B.E. in Computer Science and Technology and my master's studies in Computer Technology at East China Normal University (ECNU).
 
-My research interests lie at the intersection of computer science and digital humanities, especially data management and information retrieval. I am interested in interdisciplinary research that helps public-domain knowledge resources become more usable for social good.
+My research interests lie at the intersection of computer science and digital humanities, especially data management and information retrieval. I am interested in interdisciplinary research that helps public-domain digital humanities materials better serve social good.
 
-More specifically, I care about making educational and historical materials easier to access, preserve, understand, and reuse by students, teachers, researchers, and the wider public, while keeping the original sources visible and trustworthy.
+More specifically, I care about improving access to educational and historical materials while keeping their sources clear, traceable, and trustworthy.
 
 Outside of my academic work, I’m a proud dog and cat person and the unofficial photographer for ECNU’s campus animals. I am also a passionate home cook.
 
