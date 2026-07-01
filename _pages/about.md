@@ -24,22 +24,11 @@ News
 - 🧑‍🎓 **Sep 2023** — Started my Master's program at the School of Computer Science and Technology, ECNU.
 - 🎓 **Jul 2023** — Obtained a B.E. degree in Computer Science from the School of Computer Science and Technology, ECNU.
 
-Research
-------
-My recent work studies source-based question answering over educational and historical texts. The broader goal is to support public access to these materials by connecting questions with relevant sources and presenting evidence in a readable and traceable way.
-
 Publication
 ------
-<div style="display: flex; align-items: stretch; gap: 10px; margin-bottom: 2em;">
-  <div style="flex: 0 0 30%; max-width: 310px; border-radius: 1px; box-shadow: 0 4px 5px rgba(0,0,0,0.6); overflow: hidden;">
-    <img src="../assets/dasfaa.png" alt="DASFAA" style="width: 100%; height: auto; object-fit: contain;" />
-  </div>
-  <div style="flex: 1; font-size: 0.75rem; line-height: 1.1; display: flex; flex-direction: column; justify-content: space-between;">
-    <div>
-      <p style="margin: 0.3em 0;">International Conference on Database Systems for Advanced Applications (DASFAA 2025)</p>
-      <p style="margin: 0.3em 0;"><strong>ProRAG: Towards Reliable and Proficient AIGC-based Digital Avatar</strong></p>
-      <p style="margin: 0.3em 0;"><strong>Zhou, Y.</strong>, Yan, M., Xu, G., Yao, J.</p>
-      <p style="margin: 0.3em 0;">A source-based question-answering study that supports public access to educational and historical materials.</p>
-    </div>
-  </div>
-</div>
+
+**ProRAG: Towards Reliable and Proficient AIGC-based Digital Avatar**
+
+Yongkang Zhou, Muyang Yan, Junjie Yao, and Gang Xu. Database Systems for Advanced Applications (DASFAA 2025).
+
+This work studies source-based question answering for publicly available educational and historical materials. It focuses on organizing text sources, retrieving relevant evidence, and presenting answers in a way that supports public access while keeping the source materials traceable.
