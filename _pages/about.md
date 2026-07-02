@@ -29,10 +29,6 @@ Selected Work
 
 This peer-reviewed work explores how information retrieval can support public access to educational and historical texts. It focuses on organizing text collections and matching readers' questions with relevant passages, so the underlying materials remain easy to find and understand.
 
-<p class="publication-detail">
-  Yongkang Zhou, Muyang Yan, Junjie Yao, and Gang Xu. Database Systems for Advanced Applications (DASFAA 2025).
-</p>
-
 <div class="publication-application">
   <p class="publication-application__label">Application context</p>
   <p>
@@ -49,3 +45,7 @@ This peer-reviewed work explores how information retrieval can support public ac
     <a href="{{ '/assets/BookHumanQA.pdf' | relative_url }}">Open the interface preview as PDF</a>
   </p>
 </div>
+
+<p class="publication-reference">
+  Yongkang Zhou, Muyang Yan, Junjie Yao, and Gang Xu. Database Systems for Advanced Applications (DASFAA 2025).
+</p>
