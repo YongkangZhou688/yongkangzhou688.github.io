@@ -10,9 +10,9 @@ redirect_from:
 
 Welcome! I’m **Yongkang Zhou**. I completed both my B.E. in Computer Science and Technology and my master's studies in Computer Technology at East China Normal University (ECNU).
 
-My research interests lie at the intersection of computer science and digital humanities, especially data management and information retrieval. I am interested in interdisciplinary research that helps public-domain digital humanities materials better serve social good.
+My research interests are grounded in computer science, especially data management and information retrieval. I apply these methods in interdisciplinary contexts at the intersection of computer science and digital humanities, and I am especially interested in public-domain digital humanities materials for social good.
 
-More specifically, I care about improving access to educational and historical materials while keeping their sources clear, traceable, and trustworthy.
+More specifically, I care about improving access to educational and historical materials while keeping their sources clear, trustworthy, and easy to verify.
 
 Outside of my academic work, I’m a proud dog and cat person and the unofficial photographer for ECNU’s campus animals. I am also a passionate home cook.
 
@@ -31,4 +31,4 @@ Publication
 
 Yongkang Zhou, Muyang Yan, Junjie Yao, and Gang Xu. Database Systems for Advanced Applications (DASFAA 2025).
 
-This work studies source-based question answering for publicly available educational and historical materials. It focuses on organizing text sources, retrieving relevant evidence, and presenting answers in a way that supports public access while keeping the source materials traceable.
+This work studies source-based question answering for publicly available educational and historical materials. It focuses on organizing text sources, retrieving relevant evidence, and presenting answers in a way that supports trustworthy public access, with clear links to the original sources and a transparent retrieval process.
