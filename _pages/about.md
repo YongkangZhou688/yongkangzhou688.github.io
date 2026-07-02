@@ -19,24 +19,24 @@ Outside of my academic work, I’m a proud dog and cat person and the unofficial
 News
 ------
 - 🏅 **Sep 2025** — Received First-Class Academic Excellence Scholarship (top 5%)
-- 🎤 **May 2025** — Presented **ProRAG** at **DASFAA 2025** in Singapore.
-- 🎉 **Jan 2025** — Paper **ProRAG: Towards Reliable and Proficient AIGC-based Digital Avatar** accepted at **DASFAA 2025**.
+- 🎤 **May 2025** — Presented a peer-reviewed conference paper at **DASFAA 2025** in Singapore.
+- 🎉 **Jan 2025** — A conference paper on source-based access to educational materials was accepted at **DASFAA 2025**.
 - 🧑‍🎓 **Sep 2023** — Started my Master's program at the School of Computer Science and Technology, ECNU.
 - 🎓 **Jul 2023** — Obtained a B.E. degree in Computer Science from the School of Computer Science and Technology, ECNU.
 
-Publication
+Selected Paper
 ------
 
-**ProRAG: Towards Reliable and Proficient AIGC-based Digital Avatar**
+**DASFAA 2025 conference paper**
 
 Yongkang Zhou, Muyang Yan, Junjie Yao, and Gang Xu. Database Systems for Advanced Applications (DASFAA 2025).
 
-This work studies source-based question answering for publicly available educational and historical materials. It focuses on organizing text sources, retrieving relevant evidence, and presenting answers in a way that supports trustworthy public access, with clear links to the original sources and a transparent retrieval process.
+This peer-reviewed work studies retrieval-based access to publicly available educational and historical materials. It focuses on organizing text sources and finding relevant evidence so that readers can approach the original materials in a clear, reliable, and verifiable way.
 
 <div class="publication-application">
   <p class="publication-application__label">Application context</p>
   <p>
-    The interface below illustrates the application field of this work: retrieval-based question answering over materials related to Qu Yuan. The electronic question-answering interface, namely the digital avatar, helps the public explore classical cultural materials through relevant retrieved sources and clearer historical context.
+    The interface below illustrates the application field of this work: retrieval-based question answering over materials related to Qu Yuan. The electronic question-answering interface, namely the digital avatar in this public-education setting, helps readers explore classical cultural materials through relevant retrieved sources and concise historical context.
   </p>
   <div class="publication-application__frame">
     <iframe
