@@ -47,5 +47,5 @@ This peer-reviewed work explores how information retrieval can support public ac
 </div>
 
 <p class="publication-reference">
-  Yongkang Zhou, Muyang Yan, Junjie Yao, and Gang Xu. Database Systems for Advanced Applications (DASFAA 2025).
+  Yongkang Zhou, Muyang Yan, Junjie Yao, and Gang Xu. Database Systems for Advanced Applications (DASFAA 2025). ProRAG.
 </p>
