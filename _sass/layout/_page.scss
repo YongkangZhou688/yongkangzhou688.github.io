@@ -420,21 +420,14 @@
 }
 
 .publication-application {
-  margin-top: 1.5rem;
-  padding: 1.25rem;
+  margin-top: 1.2rem;
+  padding: 1rem;
   border: 1px solid var(--global-border-color);
   border-radius: 14px;
   background: var(--global-bg-color);
   box-shadow: 0 14px 34px rgba(15, 23, 42, 0.07);
-
-  h3 {
-    margin-top: 0;
-    margin-bottom: 0.5rem;
-    font-size: $type-size-4;
-  }
-
   p {
-    max-width: 58rem;
+    max-width: 54rem;
   }
 }
 
@@ -449,8 +442,8 @@
 }
 
 .publication-application__frame {
-  height: clamp(260px, 47vw, 520px);
-  margin-top: 1rem;
+  height: clamp(190px, 31vw, 340px);
+  margin-top: 0.75rem;
   overflow: hidden;
   border: 1px solid var(--global-border-color);
   border-radius: 10px;

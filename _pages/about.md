@@ -35,14 +35,13 @@ This work studies source-based question answering for publicly available educati
 
 <div class="publication-application">
   <p class="publication-application__label">Application context</p>
-  <h3>Qu Yuan Digital Avatar</h3>
   <p>
-    The interface below illustrates one application field of this work: a digital avatar for materials related to Qu Yuan, presented as an electronic question-answering interface. It gives a wider audience an accessible way to explore classical cultural materials, ask meaningful questions, and understand the historical context behind the answers.
+    The interface below illustrates the application field of this work: retrieval-based question answering over materials related to Qu Yuan. The electronic question-answering interface, namely the digital avatar, helps the public explore classical cultural materials through relevant retrieved sources and clearer historical context.
   </p>
   <div class="publication-application__frame">
     <iframe
       src="{{ '/assets/BookHumanQA.pdf#toolbar=0&navpanes=0&scrollbar=0' | relative_url }}"
-      title="Qu Yuan digital avatar question-answering interface"
+      title="Retrieval-based question-answering interface for Qu Yuan materials"
       loading="lazy">
     </iframe>
   </div>
