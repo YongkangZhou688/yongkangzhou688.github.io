@@ -19,19 +19,19 @@ Outside of my academic work, I’m a proud dog and cat person and the unofficial
 News
 ------
 - 🏅 **Sep 2025** — Received First-Class Academic Excellence Scholarship (top 5%)
-- 🎤 **May 2025** — Presented a peer-reviewed conference paper at **DASFAA 2025** in Singapore.
-- 🎉 **Jan 2025** — A conference paper on source-based access to educational materials was accepted at **DASFAA 2025**.
+- 🎤 **May 2025** — Presented a conference paper at **DASFAA 2025** in Singapore.
+- 🎉 **Jan 2025** — A paper on retrieval-based public access to public-domain educational and historical materials was accepted by **DASFAA 2025**, a database research conference.
 - 🧑‍🎓 **Sep 2023** — Started my Master's program at the School of Computer Science and Technology, ECNU.
 - 🎓 **Jul 2023** — Obtained a B.E. degree in Computer Science from the School of Computer Science and Technology, ECNU.
 
 Selected Paper
 ------
 
-**DASFAA 2025 conference paper**
-
-Yongkang Zhou, Muyang Yan, Junjie Yao, and Gang Xu. Database Systems for Advanced Applications (DASFAA 2025).
-
 This peer-reviewed work studies retrieval-based access to publicly available educational and historical materials. It focuses on organizing text sources and finding relevant evidence so that readers can approach the original materials in a clear, reliable, and verifiable way.
+
+<p class="publication-detail">
+  ProRAG: Towards Reliable and Proficient AIGC-based Digital Avatar. Yongkang Zhou, Muyang Yan, Junjie Yao, and Gang Xu. Database Systems for Advanced Applications (DASFAA 2025).
+</p>
 
 <div class="publication-application">
   <p class="publication-application__label">Application context</p>
