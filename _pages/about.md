@@ -19,8 +19,8 @@ Outside of my academic work, I’m a proud dog and cat person and the unofficial
 News
 ------
 - 🏅 **Sep 2025** — Received First-Class Academic Excellence Scholarship (top 5%)
-- 🎤 **May 2025** — Presented a conference paper at **DASFAA 2025** in Singapore.
-- 🎉 **Jan 2025** — A paper on retrieval-based public access to public-domain educational and historical materials was accepted by **DASFAA 2025**, a database research conference.
+- 🎤 **May 2025** — Presented my paper at **DASFAA 2025** in Singapore.
+- 🎉 **Jan 2025** — A paper on retrieval-based public access to open educational and historical materials was accepted by **DASFAA 2025**, a database research conference.
 - 🧑‍🎓 **Sep 2023** — Started my Master's program at the School of Computer Science and Technology, ECNU.
 - 🎓 **Jul 2023** — Obtained a B.E. degree in Computer Science from the School of Computer Science and Technology, ECNU.
 
