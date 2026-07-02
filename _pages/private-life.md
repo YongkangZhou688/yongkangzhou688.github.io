@@ -16,7 +16,7 @@ classes: private-life-page
   </div>
   <div class="private-life-hero__links">
     {% for section in life.sections %}
-      <a href="#{{ section.id }}">{{ section.title }}</a>
+      <a href="#{{ section.id }}" data-life-jump>{{ section.title }}</a>
     {% endfor %}
   </div>
 </section>
@@ -112,6 +112,50 @@ classes: private-life-page
 
 <script>
   (function () {
+    if ("scrollRestoration" in history) {
+      history.scrollRestoration = "manual";
+    }
+
+    const sectionIds = new Set(Array.from(document.querySelectorAll(".life-section[id]")).map((section) => section.id));
+    const hashId = window.location.hash.slice(1);
+
+    if (sectionIds.has(hashId)) {
+      history.replaceState(null, "", window.location.pathname + window.location.search);
+    }
+
+    let resetToTopOnLoad = true;
+
+    const scrollToTop = () => {
+      if (!resetToTopOnLoad) {
+        return;
+      }
+
+      window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+    };
+
+    requestAnimationFrame(scrollToTop);
+    window.addEventListener("load", () => requestAnimationFrame(scrollToTop), { once: true });
+    window.addEventListener("pageshow", (event) => {
+      if (event.persisted) {
+        requestAnimationFrame(scrollToTop);
+      }
+    });
+
+    document.querySelectorAll("[data-life-jump]").forEach((link) => {
+      link.addEventListener("click", (event) => {
+        const target = document.querySelector(link.getAttribute("href"));
+
+        if (!target) {
+          return;
+        }
+
+        event.preventDefault();
+        resetToTopOnLoad = false;
+        history.replaceState(null, "", window.location.pathname + window.location.search);
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+
     const carousels = document.querySelectorAll("[data-travel-carousel]");
 
     carousels.forEach((carousel) => {
