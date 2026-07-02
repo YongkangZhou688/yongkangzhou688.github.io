@@ -32,3 +32,21 @@ Publication
 Yongkang Zhou, Muyang Yan, Junjie Yao, and Gang Xu. Database Systems for Advanced Applications (DASFAA 2025).
 
 This work studies source-based question answering for publicly available educational and historical materials. It focuses on organizing text sources, retrieving relevant evidence, and presenting answers in a way that supports trustworthy public access, with clear links to the original sources and a transparent retrieval process.
+
+<div class="publication-application">
+  <p class="publication-application__label">Application context</p>
+  <h3>Qu Yuan Digital Avatar</h3>
+  <p>
+    The interface below illustrates one application field of this work: a digital avatar for materials related to Qu Yuan, presented as an electronic question-answering interface. It gives a wider audience an accessible way to explore classical cultural materials, ask meaningful questions, and understand the historical context behind the answers.
+  </p>
+  <div class="publication-application__frame">
+    <iframe
+      src="{{ '/assets/BookHumanQA.pdf#toolbar=0&navpanes=0&scrollbar=0' | relative_url }}"
+      title="Qu Yuan digital avatar question-answering interface"
+      loading="lazy">
+    </iframe>
+  </div>
+  <p class="publication-application__link">
+    <a href="{{ '/assets/BookHumanQA.pdf' | relative_url }}">Open the interface preview as PDF</a>
+  </p>
+</div>
