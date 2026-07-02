@@ -119,9 +119,10 @@ classes: private-life-page
       const thumbs = Array.from(carousel.querySelectorAll("[data-travel-thumb]"));
       const prev = carousel.querySelector("[data-travel-prev]");
       const next = carousel.querySelector("[data-travel-next]");
+      const thumbsTrack = carousel.querySelector("[data-travel-thumbs]");
       let current = 0;
 
-      const render = (index) => {
+      const render = (index, options = {}) => {
         current = (index + slides.length) % slides.length;
 
         slides.forEach((slide, idx) => {
@@ -132,18 +133,21 @@ classes: private-life-page
           thumb.classList.toggle("is-active", idx === current);
           if (idx === current) {
             thumb.setAttribute("aria-current", "true");
-            thumb.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
+            if (options.scrollThumb && thumbsTrack) {
+              const left = thumb.offsetLeft - (thumbsTrack.clientWidth - thumb.offsetWidth) / 2;
+              thumbsTrack.scrollTo({ left, behavior: "smooth" });
+            }
           } else {
             thumb.removeAttribute("aria-current");
           }
         });
       };
 
-      prev.addEventListener("click", () => render(current - 1));
-      next.addEventListener("click", () => render(current + 1));
+      prev.addEventListener("click", () => render(current - 1, { scrollThumb: true }));
+      next.addEventListener("click", () => render(current + 1, { scrollThumb: true }));
 
       thumbs.forEach((thumb, idx) => {
-        thumb.addEventListener("click", () => render(idx));
+        thumb.addEventListener("click", () => render(idx, { scrollThumb: true }));
       });
 
       let touchStartX = null;
@@ -159,7 +163,7 @@ classes: private-life-page
         const delta = touchEndX - touchStartX;
 
         if (Math.abs(delta) > 40) {
-          render(delta < 0 ? current + 1 : current - 1);
+          render(delta < 0 ? current + 1 : current - 1, { scrollThumb: true });
         }
 
         touchStartX = null;
